@@ -49,12 +49,13 @@ VS Code
 
 ### 📂 Projects 
 
-Real-Time Factory Monitoring System
+🏭 Real-Time Factory Monitoring System
 A surveillance system designed to detect people and objects, recognize authorized employees, and send email alerts when unauthorized individuals are detected. Because keeping an eye on things shouldn't require staring at a screen all day.
 
-Sentiment Analysis on The Simpsons Script: Explored dialogue from The Simpsons using sentiment analysis and data visualization to discover patterns and interesting insights. Turns out even cartoon characters can make for interesting data!
+📺 Sentiment Analysis on The Simpsons Script: Explored dialogue from The Simpsons using sentiment analysis and data visualization to discover patterns and interesting insights. Turns out even cartoon characters can make for interesting data!
 
 github :[ https://github.com/MasaAladwan/The_Simpsons_Sentiment_Analysis](https://github.com/MasaAladwan/The_Simpsons_Sentiment_Analysis_)
+
 
 
 ### 🤝  Always happy to connect, exchange ideas, learn from others, and work on interesting projects. If it involves data, AI, or something I've never tried before, count me in!
@@ -62,7 +63,6 @@ github :[ https://github.com/MasaAladwan/The_Simpsons_Sentiment_Analysis](https:
  ### 📫 Connect With Me
  - LinkedIn : https://www.linkedin.com/in/otaymhabutaha/
  - Email : [otaymhabutaha7@gmail.com](mailto:otaymhabutaha7@gmail.com)
- - 
 
 ### Skills and Tools 
 
